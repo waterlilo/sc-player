@@ -139,6 +139,8 @@ export function mapTrack(raw: RawTrack | undefined): Track | null {
     waveformUrl: raw.waveform_url ?? null,
     permalinkUrl: raw.permalink_url ?? "",
     playability: playability(raw),
+    plays: raw.playback_count ?? 0,
+    likes: raw.likes_count ?? 0,
   };
 }
 

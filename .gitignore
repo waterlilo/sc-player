@@ -9,6 +9,9 @@ out/
 proxy.local.json
 server/.env
 server/api/data*/
+headless/.env
+headless/data*/
+data-headless/
 server.local.json
 
 # never in the repository: environment files, keys, recordings and app data

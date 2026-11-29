@@ -35,6 +35,8 @@ export interface Track {
   waveformUrl: string | null;
   permalinkUrl: string;
   playability: Playability;
+  plays?: number;
+  likes?: number;
 }
 
 export type PlaylistRelation = "own" | "liked";
