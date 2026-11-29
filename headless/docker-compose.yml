@@ -1,0 +1,17 @@
+services:
+  scplayer:
+    build:
+      context: ..
+      dockerfile: headless/Dockerfile
+    container_name: scplayer
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "${BIND_HOST:-127.0.0.1}:${PORT:-8792}:8792"
+    volumes:
+      - scplayer-data:/data
+
+volumes:
+  scplayer-data:

@@ -29,6 +29,7 @@
   },
   "include": [
     "electron.vite.config.ts",
+    "src/headless/**/*",
     "src/main/**/*",
     "src/preload/**/*",
     "src/shared/**/*"
